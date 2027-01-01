@@ -1,7 +1,7 @@
 # My Personal Portfolio
 
 ## About Me
-I am a B.Tech first-year student interested in Python programming, web development and Artificial Intelligence.
+Hello,I am Rohitha B.Tech first-year student interested in Python programming, web development and Artificial Intelligence.
 
 ## My Skills
 - Python
