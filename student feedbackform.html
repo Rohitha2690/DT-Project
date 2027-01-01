@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Online Student Feedback System</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f0fa;
+            padding: 30px 15px;
+        }
+
+        header {
+            background-color: #7866a8;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        header h1 {
+            margin-bottom: 10px;
+        }
+
+        .container {
+            background-color: white;
+            max-width: 550px;
+            margin: 30px auto;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            text-align: center;
+            color: #7866a8;
+            margin-bottom: 25px;
+        }
+
+        label {
+            display: block;
+            margin-top: 15px;
+            margin-bottom: 8px;
+            font-weight: bold;
+            color: #444;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            font-size: 15px;
+        }
+
+        textarea {
+            resize: vertical;
+        }
+
+        button {
+            width: 100%;
+            background-color: #7866a8;
+            color: white;
+            padding: 13px;
+            border: none;
+            border-radius: 6px;
+            margin-top: 25px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #51456f;
+        }
+
+        footer {
+            text-align: center;
+            color: #666;
+            padding: 15px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Student Feedback System</h1>
+        <p>Share Your Valuable Feedback</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Feedback Form</h2>
+
+        <form>
+
+            <label for="name">Student Name</label>
+            <input type="text" id="name"
+                   placeholder="Enter your name" required>
+
+            <label for="roll">Roll Number</label>
+            <input type="text" id="roll"
+                   placeholder="Enter your roll number" required>
+
+            <label for="course">Select Course</label>
+            <select id="course" required>
+                <option value="">Choose your course</option>
+                <option>Python Programming</option>
+                <option>Web Development</option>
+                <option>Mathematics</option>
+                <option>Computer Science</option>
+            </select>
+
+            <label for="teacher">Teacher Name</label>
+            <input type="text" id="teacher"
+                   placeholder="Enter teacher name" required>
+
+            <label for="rating">Course Rating</label>
+            <select id="rating" required>
+                <option value="">Select rating</option>
+                <option>Excellent</option>
+                <option>Very Good</option>
+                <option>Good</option>
+                <option>Average</option>
+            </select>
+
+            <label for="feedback">Your Feedback</label>
+            <textarea id="feedback" rows="5"
+                      placeholder="Write your feedback here..."
+                      required></textarea>
+
+            <button type="submit">Submit Feedback</button>
+
+        </form>
+
+    </div>
+
+    <footer>
+        <p>© 2027 Student Feedback System</p>
+    </footer>
+
+</body>
+</html>
