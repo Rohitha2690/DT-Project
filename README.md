@@ -17,7 +17,7 @@ Hello,I am Rohitha B.Tech first-year student interested in Python programming, w
 
 ## Web Design Projects
 1. Dream Travel Website
-2. portfolio
+2. student registration form
 
 ## AI-Assisted Project
 AI Study Buddy - A simple project that helps students with their studies.
